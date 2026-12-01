@@ -1,11 +1,10 @@
-import json
+﻿import json
 import shutil
 from pathlib import Path
 
-BASE_APP = Path(__file__).resolve().parent
-RN_DIR = BASE_APP.parent / "tarot-egipcio-rn"
-CARDS_JSON = RN_DIR / "src" / "data" / "cards.json"
-APP_CARDS_DIR = BASE_APP / "assets" / "cards"
+REPO_ROOT = Path(__file__).resolve().parent.parent
+CARDS_JSON = REPO_ROOT / "src" / "data" / "cards.json"
+APP_CARDS_DIR = REPO_ROOT / "assets" / "cards"
 
 
 def main():
@@ -24,7 +23,7 @@ def main():
 
         nombre_archivo = Path(rel).name.lower()
         origen = indice.get(nombre_archivo)
-        destino = RN_DIR / rel
+        destino = REPO_ROOT / rel
 
         if origen and origen.exists():
             destino.parent.mkdir(parents=True, exist_ok=True)
