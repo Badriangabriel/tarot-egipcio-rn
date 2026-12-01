@@ -20,7 +20,6 @@ Abrí una terminal y ejecutá estos comandos en orden:
 1. **Clonar el repositorio:**
    ```bash
    git clone https://github.com/Badriangabriel/tarot-egipcio-rn.git
-.
 ```
 
 2. Entrar a la carpeta del proyecto:
