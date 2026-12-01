@@ -1,0 +1,178 @@
+{
+  "palos": [
+    {
+      "id": "bastos",
+      "nombre": "Bastos",
+      "elemento": "Fuego",
+      "polaridad": "Masculino",
+      "plano": "Espiritual",
+      "eje": "Acción"
+    },
+    {
+      "id": "copas",
+      "nombre": "Copas",
+      "elemento": "Agua",
+      "polaridad": "Femenino",
+      "plano": "Emocional",
+      "eje": "Sentimiento"
+    },
+    {
+      "id": "espadas",
+      "nombre": "Espadas",
+      "elemento": "Aire",
+      "polaridad": "Masculino",
+      "plano": "Mental",
+      "eje": "Pensamiento"
+    },
+    {
+      "id": "oros",
+      "nombre": "Oros o Pentáculos",
+      "elemento": "Tierra",
+      "polaridad": "Femenino",
+      "plano": "Físico",
+      "eje": "Materia"
+    }
+  ],
+  "numeros": [
+    {
+      "numero": 1,
+      "arcano_relacionado": "El Mago",
+      "clave_general": "Inicios, autoimagen, liderazgo, Yo, principio activo y totalidad en potencia.",
+      "bastos": "Nuevo proyecto, trabajo o idea. Motiva; triunfo del fuego.",
+      "espadas": "Determinación, concentración y preparación intelectual. Preparado para luchar (no hay tregua).",
+      "copas": "Inicio sentimental, unidad familiar. Mostrar al exterior.",
+      "oros": "El arcano menor más favorable. Conquista y felicidad material, bienestar, prosperidad, buena salud y ganancia."
+    },
+    {
+      "numero": 2,
+      "arcano_relacionado": "La Sacerdotisa",
+      "clave_general": "Dualidad, recepción, profundidad, cooperación y principio femenino.",
+      "bastos": "Llegada tarde, insatisfacción, estancamiento o compás de espera.",
+      "espadas": "Dar la espalda a las emociones. Dudas de pensamiento y tensión mental.",
+      "copas": "Compromiso real, fidelización de algo, relación y amistad. Buenos acuerdos.",
+      "oros": "Disfrute y placer con riesgo; proyectos sin base estable."
+    },
+    {
+      "numero": 3,
+      "arcano_relacionado": "La Emperatriz",
+      "clave_general": "Equilibrio, creatividad, expresión, principio activo de la forma y síntesis.",
+      "bastos": "Embarcarse. Fecundidad en los negocios, habilidad comercial, desarrollo y expansión.",
+      "espadas": "Mal necesario e inevitable. Ruptura y alivio a un dolor.",
+      "copas": "Reencuentro, cordialidad, reconciliación y concordia. Amistad, fraternidad, curación, hospitalidad y alegría.",
+      "oros": "Socios positivos, hábil vendedor, gente del trabajo, éxito económico, clientela y reconocimiento social."
+    },
+    {
+      "numero": 4,
+      "arcano_relacionado": "El Emperador",
+      "clave_general": "Estabilidad, materialización, norma, dominio y principio masculino.",
+      "bastos": "Bienestar y armonía en el trabajo y la familia. Refugio, seguridad lograda por cooperación y pequeño triunfo.",
+      "espadas": "Descanso mental, retiro, reposo; apartarse para pensar mejor. Tregua mental.",
+      "copas": "Expansión, hijos; exprese sus emociones. Buena rutina, pero sin emoción; apatía o rechazo.",
+      "oros": "Ahorro, suerte y necesidad de estabilizarse. Retener cosas materiales en exceso o avaricia."
+    },
+    {
+      "numero": 5,
+      "arcano_relacionado": "El Jerarca / Papa",
+      "clave_general": "Dinamismo, equilibrio, comunicación y principio activo del movimiento.",
+      "bastos": "Nuevo arte o artista. Competición y desafío para probar tus fuerzas; asumir el rol y luchar por el deseo.",
+      "espadas": "Problema existencial; obligado a luchar. Pensamiento versátil; comunica y hace lo que piensa; final de un mandato.",
+      "copas": "Pasar el puente, duelo emocional. Aceptar y continuar.",
+      "oros": "Movimiento de cosas materiales o dinero por consciencia u orgullo; salir de una situación."
+    },
+    {
+      "numero": 6,
+      "arcano_relacionado": "Los Amantes",
+      "clave_general": "Belleza, armonía, orden, familia, amor y decisión.",
+      "bastos": "Espera y prudencia de un éxito con discreción. Vocación de servicio, buenas noticias y descanso.",
+      "espadas": "Vía de escape o salida de emergencia. Cautela, cambio de perspectiva, pensar en cambios y prudencia.",
+      "copas": "Aceptación personal, nuestra infancia y el pasado. Nuevas amistades, nuevos amores y ofrenda.",
+      "oros": "Dar o recibir. Justicia social, mudanzas, caridad, recompensa y apoyo mutuo."
+    },
+    {
+      "numero": 7,
+      "arcano_relacionado": "El Carro",
+      "clave_general": "Responsabilidad, análisis, principio activo de la acción y triunfo.",
+      "bastos": "Supera dificultades, sabe moverse; voluntad. Su esfuerzo tiene recompensa y autoconfianza.",
+      "espadas": "Coraje mental, fortaleza de pensamiento, firmeza y perseverancia. Reflexione y no se autoengañe.",
+      "copas": "Indecisión sentimental. Seguir impulsos afectivos; acepte o viva de ilusiones y fantasías; no todo es lo que parece.",
+      "oros": "Proceso de maduración. Analizar e inventariar las realizaciones; puede descansar."
+    },
+    {
+      "numero": 8,
+      "arcano_relacionado": "La Justicia",
+      "clave_general": "Causa y efecto, límite y expansión, karma, leyes y autoridad.",
+      "bastos": "Todo va en la misma dirección. Fin satisfactorio y oportunidad.",
+      "espadas": "Juicios mentales, prejuicios y limitaciones. Autocrítica; momento de debilidad mental.",
+      "copas": "Desilusión amorosa, timidez, alejamiento, límites y corte.",
+      "oros": "Trabajo de hormiga, habilidad artesanal, desarrollo y expansión profesional."
+    },
+    {
+      "numero": 9,
+      "arcano_relacionado": "El Eremita",
+      "clave_general": "Reflexión, autoconfianza, filantropía, soledad, cierres, protección y perfección.",
+      "bastos": "Protección, coraza, sentirse amenazado. Sabiduría, autodominio y fe más que nunca.",
+      "espadas": "Preocupación por el pasado o ansiedad por el futuro, insomnio. Calma para iluminar los pensamientos; tiempo de estudio.",
+      "copas": "Buena salud, deseos cumplidos. Reflexión sobre el pasado, consciencia y aprendizaje emocional; tiempo de soledad.",
+      "oros": "Independencia económica y autosuficiencia. Tienes recursos, soledad, realización y disfrute de logros."
+    },
+    {
+      "numero": 10,
+      "arcano_relacionado": "La Retribución / Rueda",
+      "clave_general": "Nuevo inicio, nuevas decisiones y nuevo liderazgo.",
+      "bastos": "Conclusión positiva. Aprender a delegar y enfocarse; evitar autoengaño y priorizar.",
+      "espadas": "Pensar de vuelta; tiene otra oportunidad. Autoexigencia; lo inevitable trae renovación.",
+      "copas": "Felicidad familiar, ambiente favorable, compromiso y armonías; cuidar lo construido.",
+      "oros": "Atención en los detalles, bien familiar, inicio de cambios favorables y protección."
+    }
+  ],
+  "corte": [
+    {
+      "id": "rey",
+      "figura": "Rey",
+      "rol": "Poder activo",
+      "general": "Sabiduría y experiencia, autoridad, acción y realización. Invertido puede representar mujer.",
+      "combinaciones": {
+        "bastos": "Fuego + Fuego — Poder creador: noble, generoso, equilibrado, tradicional, honrado, buen jefe y humano.",
+        "espadas": "Fuego + Aire — Poder mental: equilibrado, inteligente, analítico, valiente, justo, con dotes de mando y facilidad para montar proyectos.",
+        "copas": "Agua + Fuego — Poder amoroso: maduro, culto, amable, fiel, generoso, creativo y sensible a las artes.",
+        "oros": "Fuego + Tierra — Poder económico: responsable, buena intuición para los negocios, estable, fiel con su pareja y amigos."
+      }
+    },
+    {
+      "id": "reina",
+      "figura": "Reina",
+      "rol": "Poder pasivo",
+      "general": "Autoridad receptiva, implicación, entrega, hogar, sabiduría y madurez. Invertida también puede significar hombre.",
+      "combinaciones": {
+        "bastos": "Fuego + Agua — Poder amable: tranquila, equilibrada, hogareña, práctica, generosa, firme con tacto y buena trabajadora.",
+        "espadas": "Aire receptivo — Aguda y perceptiva: sensata, espiritual, intelectual, intuitiva y profunda; tiende a mirar el pasado y acepta su presente con dignidad.",
+        "copas": "Agua + Agua — Sentimiento puro: bondadosa, amorosa, tierna, justa, honesta, poética, trabajadora y práctica.",
+        "oros": "Tierra receptiva — Bienestar e iniciativa: con experiencia, inteligente, poder de iniciativa, buena amiga y hábil en negocios."
+      }
+    },
+    {
+      "id": "caballero",
+      "figura": "Caballero",
+      "rol": "Factor intermedio",
+      "general": "Movimiento, novedades, fogosidad, viajes, iniciativa y mensajes (pueden ser hombre o mujer).",
+      "combinaciones": {
+        "bastos": "Aire + Fuego — Cambios y viajes: impetuoso, visceral, amante de la acción; indica mudanzas, cambios repentinos y partidas sin avisar.",
+        "espadas": "Aire + Aire — Pensamiento frío e impersonal: enérgico, valiente, decidido, hábil y precipitado; va directo a lo que busca.",
+        "copas": "Aire + Agua — Conquista y cambios en amor: sensible, bondadoso, poco materialista; llegada de amor, invitación, atracción y avance afectivo.",
+        "oros": "Aire + Tierra — Transacciones económicas: honrado, trabajador, responsable, perseverante, organizado, de confianza y con iniciativa."
+      }
+    },
+    {
+      "id": "sota",
+      "figura": "Sota",
+      "rol": "Inicio de las cosas",
+      "general": "Aprendices, ilusión, predisposición, juventud y etapa de crecimiento.",
+      "combinaciones": {
+        "bastos": "Tierra + Fuego — Espíritu creativo: persona muy predispuesta, ambiciosa, enérgica, fuerte e inteligente; portadora de noticias.",
+        "espadas": "Tierra + Aire — Espíritu inventivo: joven equilibrado, analítico, cerebral, discreto, observador y curioso; actúa solo si es necesario.",
+        "copas": "Tierra + Agua — Inicio del amor: llegada de mensaje importante; prevalece la intuición ante el amor, sensibilidad y consolidación de vínculo.",
+        "oros": "Tierra + Tierra — Sentido práctico: llegada de noticias sobre negocios o dinero, potencial para desarrollar proyectos, estudiar y aprender."
+      }
+    }
+  ]
+}

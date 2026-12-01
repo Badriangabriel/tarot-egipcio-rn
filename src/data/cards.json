@@ -1,0 +1,930 @@
+[
+  {
+    "id": "01-el-mago",
+    "numero": 1,
+    "nombre": "El Mago",
+    "arquetipo": "Principio activo, voluntad creadora e iniciativa consciente",
+    "interpretacion": {
+      "frase_clave": "Sé en tus obras como eres en tus pensamientos.",
+      "derecha": "Nuevo comienzo, proyecto o fase con impulso creador, foco, liderazgo y responsabilidad consciente.",
+      "invertida": "Inercia, dispersión, objetivos difusos, falta de foco o exceso de control y orgullo.",
+      "planos": {
+        "superior_espiritual": "Ojos de Horus / Udyat (visión unificada solar y lunar), halcón Hor-hur y letra Álef en el plano espiritual.",
+        "medio_mental": "Osiris de perfil sosteniendo el cetro heka, índice hacia la tierra, collar menat, faldellín verde e ibis de Thoth.",
+        "inferior_material": "Cubo sobre las aguas de la vida: orden, estructura y concreción de las fuerzas en el plano material."
+      },
+      "numerologia": "El 1 simboliza la unidad iniciadora, el punto de partida, la dirección y la capacidad de plasmar ideas en hechos.",
+      "meditacion": "Concentrar la atención en el presente para ordenar los pensamientos y actuar con serenidad."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Álef (Aleph)",
+        "significado_literal": "Buey",
+        "sentido_en_carta": "Soplo inicial, impulso primero, aire/aliento creador y apertura de un nuevo ciclo."
+      },
+      "simbolos_egipcios": [
+        "Ojo de Horus (Udyat): protección, salud y visión unificada entre sol y luna.",
+        "Cetro Heka: dirección, magia y autoridad consciente.",
+        "Ibis / Thoth: sabiduría, escritura y palabra creadora.",
+        "Cubo y altar de elementos: concreción y equilibrio de fuerzas."
+      ],
+      "colores_clave": [
+        "Dorado / Amarillo: eternidad, inteligencia, claridad y realización.",
+        "Verde: vitalidad, crecimiento, sanación y esperanza.",
+        "Azul: espiritualidad, receptividad y verdad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Sol en Leo",
+      "planeta": "Sol",
+      "signo": "Leo",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Creatividad, confianza, liderazgo natural e individuación de la conciencia para irradiar propósitos."
+    }
+  },
+  {
+    "id": "02-la-sacerdotisa",
+    "numero": 2,
+    "nombre": "La Sacerdotisa",
+    "arquetipo": "Sabiduría interior, intuición, receptividad y custodia de lo oculto",
+    "interpretacion": {
+      "frase_clave": "El viento y las olas van siempre a favor de quien sabe navegar.",
+      "derecha": "Momento de reserva, escucha intuitiva, reflexión interior, paciencia y gestación de bases antes de actuar con fuerza.",
+      "invertida": "Desorden emocional, falta de concentración, pensamiento confuso, postergación o tensión al esperar que lo oculto salga a la luz.",
+      "planos": {
+        "superior_espiritual": "Espíritu lunar asociado a Gabriel, doble corona de Isis, cuernos de Apis, ave ibis y letra Beit en el plano espiritual.",
+        "medio_mental": "Isis sentada entre columnas con velo, cruz ankh sobre el pecho, libro abierto en su regazo y vestimenta azul.",
+        "inferior_material": "Dos columnas/troncos djed sobre las aguas de la vida: equilibrio entre lo visible y lo oculto."
+      },
+      "numerologia": "El 2 representa la polaridad receptiva, la dualidad, la intuición, la cooperación y el trabajo sutil con lo inconsciente.",
+      "meditacion": "Observar en calma y silencio para escuchar la intuición sin forzar respuestas rápidas."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Beit (Beith / Bet)",
+        "significado_literal": "Casa o habitación",
+        "sentido_en_carta": "Morada interior, receptividad, santuario del alma y bendición en lo cotidiano."
+      },
+      "simbolos_egipcios": [
+        "Cruz Ansada (Ankh): vida eterna, espíritu encarnado y virtud.",
+        "Velo de Isis: misterio, profundización gradual y sabiduría reservada.",
+        "Pilar Djed: estabilidad, sostén y continuidad.",
+        "Ibis: memoria, registro y conexión con los ciclos lunares."
+      ],
+      "colores_clave": [
+        "Azul: espiritualidad, verdad, introspección y receptividad.",
+        "Blanco: pureza, claridad y revelación.",
+        "Negro: misterio, sombra fértil y transformación."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Luna en Cáncer",
+      "planeta": "Luna",
+      "signo": "Cáncer",
+      "elemento": "Agua",
+      "lectura_astrologica": "Sensibilidad profunda, protección del hogar y de los vínculos, memoria emocional y ritmo cíclico."
+    }
+  },
+  {
+    "id": "03-la-emperatriz",
+    "numero": 3,
+    "nombre": "La Emperatriz",
+    "arquetipo": "Fertilidad creadora, abundancia, expresión y realización",
+    "interpretacion": {
+      "frase_clave": "Tejiendo está tu telar, telas para tu uso y telas que no has de usar.",
+      "derecha": "Realización material o proyecto en marcha, creatividad activa, fertilidad de ideas, expansión y armonía con los procesos naturales.",
+      "invertida": "Bloqueo creativo, pesimismo, dispersión, sobreprotección de lo creado o desánimo ante los cambios.",
+      "planos": {
+        "superior_espiritual": "Inteligencia de Júpiter (Yophiel), doce estrellas vinculadas al zodíaco, vaso hes y letra Guímel.",
+        "medio_mental": "Mut/Nejbet coronada con copa y cobra, cetro con esfera, vestimenta verde y cubo como asiento.",
+        "inferior_material": "Luna creciente en las aguas de la vida: fecundidad, impulso creciente y siembra."
+      },
+      "numerologia": "El 3 expresa síntesis creativa, expresión, trilogía de cuerpo-mente-alma y dinamismo generador.",
+      "meditacion": "Cultivar ideas con constancia y confianza para dar forma concreta a lo que se desea crear."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Guímel (Gimel)",
+        "significado_literal": "Camello",
+        "sentido_en_carta": "Movimiento, avance, servicio, flujo de dar y recibir y travesía fructífera."
+      },
+      "simbolos_egipcios": [
+        "Uraeus / Cobra: protección, realeza y maestría.",
+        "Vaso Hes: ofrenda, fluir vital y purificación.",
+        "Cubo: base estable y orden sobre la materia.",
+        "Luna creciente: impulso de crecimiento y fertilidad."
+      ],
+      "colores_clave": [
+        "Verde: naturaleza, crecimiento, fertilidad y esperanza.",
+        "Dorado / Amarillo: inteligencia, madurez y realización.",
+        "Azul: claridad mental y conexión espiritual."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Júpiter en Sagitario",
+      "planeta": "Júpiter",
+      "signo": "Sagitario",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Expansión, optimismo, visión amplia, búsqueda de sentido e impulso creativo con horizonte."
+    }
+  },
+  {
+    "id": "04-el-emperador",
+    "numero": 4,
+    "nombre": "El Emperador",
+    "arquetipo": "Estructura, liderazgo, voluntad ordenada y concreción",
+    "interpretacion": {
+      "frase_clave": "Al trabajo de tus manos da bendición y en el del pensamiento pon corazón.",
+      "derecha": "Orden, autoridad serena, concreción práctica, estabilidad, capacidad de mando y construcción de bases firmes.",
+      "invertida": "Rigidez excesiva, autoritarismo, control desmedido, impaciencia ante cambios o falta de estructura y constancia.",
+      "planos": {
+        "superior_espiritual": "Signácula de Zazel, mano abierta como gesto de dar/concretar y letra Dálet.",
+        "medio_mental": "Amón sentado sobre cubo con figura de Bastet/gato, cayado heka, collar menat y manto verde.",
+        "inferior_material": "Cartucho con cetro uas y jeroglífico men sobre las aguas: dominio y encauzamiento de fuerzas."
+      },
+      "numerologia": "El 4 representa estructura, solidez, medida, organización, disciplina y materialización.",
+      "meditacion": "Alinear voluntad, disciplina y corazón para sostener decisiones con firmeza sin caer en la dureza."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Dálet (Daleth / Dalet)",
+        "significado_literal": "Puerta",
+        "sentido_en_carta": "Umbral de concreción, estabilidad, toma de decisión consciente y paso de lo interno a lo manifiesto."
+      },
+      "simbolos_egipcios": [
+        "Cetro Uas: poder, conducción y dominio.",
+        "Cayado / Heka: guía, autoridad y custodia de recursos.",
+        "Gato / Bastet: autocontrol, vigilancia y resguardo del hogar.",
+        "Cubo: estabilidad, norma y cuatro direcciones/elementos."
+      ],
+      "colores_clave": [
+        "Verde: estabilidad, resistencia y crecimiento sostenido.",
+        "Rojo: acción, determinación y fuerza vital.",
+        "Azul: lucidez, verdad y gobierno de la mente."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Urano en Acuario",
+      "planeta": "Urano",
+      "signo": "Acuario",
+      "elemento": "Aire",
+      "lectura_astrologica": "Renovación de estructuras, independencia, visión de futuro y organización orientada a un orden mayor."
+    }
+  },
+  {
+    "id": "05-el-jerarca",
+    "numero": 5,
+    "nombre": "El Jerarca",
+    "arquetipo": "Guía, discernimiento, ley, enseñanza y puente entre planos",
+    "interpretacion": {
+      "frase_clave": "De oídas te había oído, mas ahora mis ojos te ven y mi corazón te siente.",
+      "derecha": "Buen consejo, claridad mental, discernimiento, liderazgo ético, mediación y alineación entre principios y acción.",
+      "invertida": "Falta de discernimiento, rigidez dogmática, mal consejo, estancamiento o desconexión de la propia guía interna.",
+      "planos": {
+        "superior_espiritual": "Espíritu de Raphael, llama de verdad, jeroglífico de planificación/santuario y letra Hei.",
+        "medio_mental": "Anubis/sacerdote funerario con máscara negra, bastón sejem, cota blanca y faldellín rosado.",
+        "inferior_material": "Balanza dentro de cartucho rosa sobre las aguas: equilibrio, conciencia y medida de las acciones."
+      },
+      "numerologia": "El 5 simboliza mediación, búsqueda de conocimiento, puente entre lo espiritual y lo humano, y movimiento consciente.",
+      "meditacion": "Escuchar en silencio la guía interna y contrastar las decisiones con verdad y rectitud."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Hei (Hé / Heh)",
+        "significado_literal": "Ventana o aliento de vida",
+        "sentido_en_carta": "Soplo vital, expresión del ser (pensamiento, palabra y acción) y apertura a la comprensión."
+      },
+      "simbolos_egipcios": [
+        "Balanza y Pluma de Maat: justicia, verdad, conciencia y equilibrio.",
+        "Bastón Sejem: autoridad, dirección y enlace entre planos.",
+        "Máscara de Anubis: tránsito, lucidez y custodia del umbral.",
+        "Llama: claridad, discernimiento y verdad."
+      ],
+      "colores_clave": [
+        "Blanco: pureza, verdad y claridad.",
+        "Negro: profundidad, misterio y fertilidad del limo.",
+        "Rojo / Rosa: compasión, amor y fuerza activa."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Mercurio en Virgo",
+      "planeta": "Mercurio",
+      "signo": "Virgo",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Análisis lúcido, discernimiento práctico, método, atención al detalle y comunicación clara."
+    }
+  },
+  {
+    "id": "06-la-indecision",
+    "numero": 6,
+    "nombre": "La Indecisión",
+    "arquetipo": "Elección, polaridad, vínculos y alineación entre deseo y corazón",
+    "interpretacion": {
+      "frase_clave": "Trabajos me das, Señor, mas con ellos fortaleza.",
+      "derecha": "Encrucijada o decisión importante, apertura afectiva o vincular, necesidad de elegir con libertad y escuchar el corazón.",
+      "invertida": "Dudas paralizantes, confusión, apego a lo pasado, tensiones vinculares o falta de claridad para comprometerse con una elección.",
+      "planos": {
+        "superior_espiritual": "Inteligencia de Mercurio (Tiriel), símbolo lunar en espiral y letra Vav.",
+        "medio_mental": "Joven con brazos cruzados en postura osiríaca entre dos figuras femeninas (Isis y Neftis) y arquero superior.",
+        "inferior_material": "Triángulo oscuro en las aguas a la altura de las rodillas: potencial latente y decisión por asumir."
+      },
+      "numerologia": "El 6 representa armonía, elección, vínculos, reciprocidad y búsqueda de equilibrio entre opuestos.",
+      "meditacion": "Reconocer qué opción honra el corazón y la paz interior antes de decidir."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Vav (Vau)",
+        "significado_literal": "Clavo o gancho",
+        "sentido_en_carta": "Enlace, conexión entre opuestos, puente entre estados y decisión que une lo disperso."
+      },
+      "simbolos_egipcios": [
+        "Postura osiríaca: pausa, tránsito y disposición interior.",
+        "Figuras de Isis y Neftis: polaridad entre luz/nutrición y sombra/transformación.",
+        "Arquero / Flecha: dirección, foco y decisión.",
+        "Triángulo invertido en el agua: profundidad emocional y potencial por encauzar."
+      ],
+      "colores_clave": [
+        "Amarillo / Dorado: claridad, vitalidad y conciencia.",
+        "Azul: verdad, mente y profundidad.",
+        "Verde: fertilidad, crecimiento y vida."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Venus en Tauro",
+      "planeta": "Venus",
+      "signo": "Tauro",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Valoración personal, vínculos estables, sensualidad, lealtad y búsqueda de seguridad afectiva y material."
+    }
+  },{
+    "id": "07-el-triunfo",
+    "numero": 7,
+    "nombre": "El Triunfo",
+    "arquetipo": "Voluntad en movimiento, dominio de opuestos, dirección y avance",
+    "interpretacion": {
+      "frase_clave": "Cuando la ciencia entre a tu corazón y la sabiduría sea dulce a tu alma, pide y te será dado.",
+      "derecha": "Avance decidido, conquista de metas, superación de obstáculos, iniciativa, viaje o cambio con propósito.",
+      "invertida": "Falta de claridad, dispersión o inconstancia, cansancio, evasión o el ego tomando el mando.",
+      "planos": {
+        "superior_espiritual": "Fuerza vital dorada, signácula de Bethor, golondrina y letra Zain en el plano superior.",
+        "medio_mental": "Horus/auriga en el carro con espada y cetro, columnas tricolores y dos esfinges (verde y negra) tirando en direcciones opuestas.",
+        "inferior_material": "Carro atravesando las aguas: prueba emocional y transmutación de tensiones en aprendizaje."
+      },
+      "numerologia": "El 7 simboliza armonía, búsqueda espiritual, síntesis, ciclos y dominio consciente de las fuerzas en juego.",
+      "meditacion": "Sostener constancia y enfoque para conducir impulsos opuestos hacia una dirección clara."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Zain (Zayin)",
+        "significado_literal": "Espada",
+        "sentido_en_carta": "Discernimiento, corte de ataduras, impulso dirigido y acción de la gracia."
+      },
+      "simbolos_egipcios": [
+        "Esfinges: dualidad de fuerzas o impulsos a integrar sin represión.",
+        "Golondrina: constancia, fe, anuncio de renovación y buen augurio.",
+        "Cetro y espada: dirección consciente, equilibrio y avance."
+      ],
+      "colores_clave": [
+        "Amarillo / Dorado: claridad, vitalidad y realización.",
+        "Azul: espiritualidad, mente serena y verdad.",
+        "Verde: crecimiento, equilibrio y vitalidad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Neptuno en Piscis",
+      "planeta": "Neptuno",
+      "signo": "Piscis",
+      "elemento": "Agua",
+      "lectura_astrologica": "Intuición, sensibilidad, inspiración y sentido de propósito cuando se evita la evasión o la confusión."
+    }
+  },
+  {
+    "id": "08-la-justicia",
+    "numero": 8,
+    "nombre": "La Justicia",
+    "arquetipo": "Equilibrio, ley de causa y efecto, discernimiento, verdad y orden",
+    "interpretacion": {
+      "frase_clave": "Edifica un altar en tu corazón, mas no hagas de tu corazón un altar.",
+      "derecha": "Equilibrio, resolución justa, concreción material, responsabilidad por los propios actos, claridad y orden.",
+      "invertida": "Desequilibrio, rigidez o autocrítica excesiva, demoras o conflictos legales/financieros, necesidad de revisar con honestidad.",
+      "planos": {
+        "superior_espiritual": "Signácula de Saturno, globo de Ra, pluma ascensional, jeroglífico jo kh y letra Jet.",
+        "medio_mental": "Maat con corona atef y plumas de avestruz, espada de doble filo y balanza en el punto fiel sobre tres escalones.",
+        "inferior_material": "Ouroboros en las aguas primordiales: ciclo de transformación, cierre y renacer."
+      },
+      "numerologia": "El 8 representa justicia, medida, reciprocidad, disciplina, firmeza y unión de planos.",
+      "meditacion": "Evaluar los hechos sin juicio ni autoengaño para restablecer el equilibrio interior."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Jet (Heith / Cheth)",
+        "significado_literal": "Recipiente, separación o valla",
+        "sentido_en_carta": "Límite, medida, discernimiento, equilibrio y transición consciente entre etapas."
+      },
+      "simbolos_egipcios": [
+        "Balanza y Pluma de Maat: verdad, justicia, conciencia y armonía cósmica.",
+        "Ouroboros: eterno retorno, cierre de ciclo y regeneración.",
+        "Espada: discernimiento, rectitud y corte de lo que limita."
+      ],
+      "colores_clave": [
+        "Azul: verdad, serenidad y lucidez mental.",
+        "Amarillo / Dorado: conciencia, claridad y madurez.",
+        "Rojo: energía, acción y decisión."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Saturno en Capricornio",
+      "planeta": "Saturno",
+      "signo": "Capricornio",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Disciplina, responsabilidad, estructura firme, ley y madurez obtenida a través del esfuerzo sostenido."
+    }
+  },
+  {
+    "id": "09-el-eremita",
+    "numero": 9,
+    "nombre": "El Eremita",
+    "arquetipo": "Introspección, búsqueda interior, prudencia, sabiduría y guía",
+    "interpretacion": {
+      "frase_clave": "Sube al monte y contempla la tierra prometida, mas no te digo que entrarás en ella.",
+      "derecha": "Retiro reflexivo, prudencia, guía interna o externa, cierre de etapa, claridad espiritual y avance sereno.",
+      "invertida": "Aislamiento, falta de vitalidad, inmadurez o evasión de responsabilidades, falta de objetividad o momento poco propicio para nuevos compromisos.",
+      "planos": {
+        "superior_espiritual": "Luz solar central, signácula de Phaleg, cuerda/manea y letra Tet en el plano superior.",
+        "medio_mental": "Eremita con manto azul y negro, lámpara de sabiduría y llama, cayado heka y palmera datilera.",
+        "inferior_material": "Luna en el plano inferior: refugio, privacidad, introspección y transformación de emociones."
+      },
+      "numerologia": "El 9 simboliza culminación de ciclo, sabiduría, compasión, introspección y preparación para un nuevo comienzo.",
+      "meditacion": "Hacer silencio exterior e interior para escuchar la propia luz y discernir el próximo paso."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Tet (Teith)",
+        "significado_literal": "Escudo o serpiente/canasta",
+        "sentido_en_carta": "Protección interior, revelación de lo oculto, recogimiento y fuerza silenciosa."
+      },
+      "simbolos_egipcios": [
+        "Lámpara y llama: guía, discernimiento y luz interior.",
+        "Palmera datilera: resistencia, renacimiento y longevidad.",
+        "Cayado Heka: sostén, dirección y autoridad serena."
+      ],
+      "colores_clave": [
+        "Azul: introspección, profundidad y verdad.",
+        "Negro: misterio, recogimiento y sombra a iluminar.",
+        "Amarillo / Dorado: sabiduría, luz y claridad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Marte en Aries",
+      "planeta": "Marte",
+      "signo": "Aries",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Impulso inicial, valentía, determinación y autonomía cuando la energía se canaliza con prudencia."
+    }
+  },
+  {
+    "id": "10-la-retribucion",
+    "numero": 10,
+    "nombre": "La Retribución",
+    "arquetipo": "Ciclos, cambio de etapa, destino, oportunidad y movimiento",
+    "interpretacion": {
+      "frase_clave": "Costoso es el saber que compras con la experiencia, y más costoso el que te falta comprar.",
+      "derecha": "Cierre de un ciclo e inicio de otro, cambios favorables, resolución, oportunidad, movimiento o revelación.",
+      "invertida": "Bloqueos, prudencia necesaria, postergar inicios, revisar promesas o resolver un nudo emocional.",
+      "planos": {
+        "superior_espiritual": "Esfinge Hu en el plano superior, jeroglífico ui de dualidad, inteligencia de Graphiel y letra Iud.",
+        "medio_mental": "Rueda con Horus Sokar ascendiendo y Ammit descendiendo: movimiento cíclico entre evolución y transformación.",
+        "inferior_material": "Eje sumergido, huevos kneph y serpientes Irto y Kematef: germen de renovación en lo profundo."
+      },
+      "numerologia": "El 10 representa rotación, cambio continuo, transición de ciclo, síntesis y apertura a una nueva etapa.",
+      "meditacion": "Aceptar el movimiento cíclico de la vida y responder con lucidez ante cada giro."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Iud (Yod / Yud)",
+        "significado_literal": "Mano",
+        "sentido_en_carta": "Principio activo, semilla de creación, capacidad de obrar y cumplimiento de un ciclo."
+      },
+      "simbolos_egipcios": [
+        "Rueda solar / del destino: ciclos, tiempos y alternancia de etapas.",
+        "Esfinge: síntesis de fuerzas, enigma y custodia del saber.",
+        "Serpientes simétricas: polaridad, sanación y regeneración."
+      ],
+      "colores_clave": [
+        "Amarillo / Dorado: movimiento mental, luz y realización.",
+        "Blanco: pureza, liberación y síntesis.",
+        "Azul: profundidad, inconsciente y verdad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Plutón en Escorpio",
+      "planeta": "Plutón",
+      "signo": "Escorpio",
+      "elemento": "Agua",
+      "lectura_astrologica": "Transformación profunda, depuración de lo viejo, regeneración e intensidad emocional."
+    }
+  },
+  {
+    "id": "11-la-persuasion",
+    "numero": 11,
+    "nombre": "La Persuasión",
+    "arquetipo": "Dominio sereno de los instintos, coraje, persuasión y fuerza interior",
+    "interpretacion": {
+      "frase_clave": "Gozoso en la esperanza, sufrido en la tribulación, sé constante en la oración.",
+      "derecha": "Confianza en la propia fuerza, templanza frente a impulsos o ira, etapa creativa, paciencia y liderazgo sereno.",
+      "invertida": "Falta de voluntad, temor a actuar, represión, tensión física/nerviosa o dificultad para expresarse.",
+      "planos": {
+        "superior_espiritual": "Inteligencia solar Nakhiel sobre triángulo invertido, jeroglífico k y letra Caf.",
+        "medio_mental": "Mut/Sekhmet en actitud serena cerrando las fauces del león: dominio amoroso sobre pasiones e impulsos.",
+        "inferior_material": "Horus como halcón con flagelo bak sobre basilisco en las aguas: superación del obstáculo instintivo."
+      },
+      "numerologia": "El 11 es número maestro de prueba, persuasión, intuición, coraje y servicio.",
+      "meditacion": "Transformar la impaciencia o el temor en fuerza serena y palabras medidas."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Caf (Kaph)",
+        "significado_literal": "Palma de la mano",
+        "sentido_en_carta": "Potencial, contención, modelado consciente de la fuerza y dominio de lo instintivo."
+      },
+      "simbolos_egipcios": [
+        "León / Sekhmet: fuerza vital, coraje y energía pasional por encauzar.",
+        "Halcón Horus con flagelo: protección, dirección y elevación.",
+        "Basilisco / serpiente: impulso básico a integrar con conciencia."
+      ],
+      "colores_clave": [
+        "Rojo: energía, pasión y fuerza vital.",
+        "Verde: chakra cardíaco, crecimiento y sanación.",
+        "Azul: dominio mental y serenidad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Sol en Aries",
+      "planeta": "Sol",
+      "signo": "Aries",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Iniciativa, coraje y afirmación personal, con el aprendizaje de moderar la impaciencia."
+    }
+  },
+  {
+    "id": "12-el-apostolado",
+    "numero": 12,
+    "nombre": "El Apostolado",
+    "arquetipo": "Nueva perspectiva, pausa consciente, entrega, aceptación y soltar apegos",
+    "interpretacion": {
+      "frase_clave": "Aunque el Sol te fatigue de día y la Luna te contriste de noche, no lleves tu pie al resbaladero, ni duermas cuando haces guardia.",
+      "derecha": "Pausa necesaria, cambio de mirada, entrega desinteresada, aceptación, revisión de posturas y aplazar decisiones precipitadas.",
+      "invertida": "Inercia, resistencia a aceptar la realidad, retrasos, desgaste o cierre/separación en un vínculo.",
+      "planos": {
+        "superior_espiritual": "Espíritu lunar Phul, rueda dividida en cuatro cuadrantes, león superior y letra Lámed.",
+        "medio_mental": "Figura suspendida entre columnas de nueve niveles cromáticos, con brazos en triángulo y gotas que caen.",
+        "inferior_material": "Jeroglífico mes ('dar a luz' / enseñanza) sobre las aguas verdes del Nilo: fruto de la pausa y la entrega."
+      },
+      "numerologia": "El 12 simboliza cierre de ciclo, doce medidas/signos, entrega y aprendizaje a través de una pausa.",
+      "meditacion": "Mirar la situación desde otro ángulo y soltar lo que ya cumplió su etapa."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Lámed (Lamed)",
+        "significado_literal": "Aguijón o bastón de pastor",
+        "sentido_en_carta": "Aprendizaje, enseñanza, aspiración, impulso interior y entrega consciente."
+      },
+      "simbolos_egipcios": [
+        "Rueda y cuatro direcciones: orden cósmico y equilibrio de fuerzas.",
+        "Jeroglífico Mes: nacimiento de una comprensión o enseñanza.",
+        "Columnas escalonadas: proceso gradual de maduración."
+      ],
+      "colores_clave": [
+        "Azul: espiritualidad, entrega y profundidad.",
+        "Amarillo / Dorado: sabiduría y claridad.",
+        "Verde: esperanza, renacimiento y fertilidad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Luna en Tauro",
+      "planeta": "Luna",
+      "signo": "Tauro",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Estabilidad emocional, búsqueda de seguridad, paciencia y serenidad, con el reto de soltar el apego a lo estático."
+    }
+  },
+  {
+    "id": "13-la-inmortalidad",
+    "numero": 13,
+    "nombre": "La Inmortalidad",
+    "arquetipo": "Transformación profunda, cierre de ciclo, depuración y renacimiento",
+    "interpretacion": {
+      "frase_clave": "La noche ha pasado y llegó el nuevo día; revistete, pues, con las armas de la luz.",
+      "derecha": "Renovación profunda, fin de una etapa, nuevos proyectos o cambios (trabajo, vínculo, rumbo), limpieza de lo que ya no va.",
+      "invertida": "Resistencia al cambio, apego al pasado o al dolor, crisis de identidad, estancamiento o desgaste mental.",
+      "planos": {
+        "superior_espiritual": "Espíritu de Mercurio Ophiel, lotos y papiros entrelazados, halcón Hor-Nub y letra Mem.",
+        "medio_mental": "Ptah segando espigas junto a flores de loto: depuración consciente de lo viejo para dar lugar a lo nuevo.",
+        "inferior_material": "Espigas y guadaña sobre la tierra: ciclo natural de cosecha, transformación y regeneración."
+      },
+      "numerologia": "El 13 simboliza transformación radical, depuración, paso de un estado a otro y apertura a lo nuevo.",
+      "meditacion": "Dejar ir lo que ya cumplió su ciclo para abrir espacio a una etapa más auténtica."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Mem",
+        "significado_literal": "Agua",
+        "sentido_en_carta": "Purificación, aguas primordiales, transformación y tránsito de un estado a otro."
+      },
+      "simbolos_egipcios": [
+        "Guadaña y espigas: cosecha, cierre de ciclo y renovación.",
+        "Loto y papiro entrelazados: unión de opuestos y renacimiento.",
+        "Halcón Hor-Nub: mirada renovada y vitalidad."
+      ],
+      "colores_clave": [
+        "Negro: transformación, umbral y promesa de lo nuevo.",
+        "Verde: renovación, fertilidad y vitalidad.",
+        "Azul: profundidad y consagración."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Mercurio en Géminis",
+      "planeta": "Mercurio",
+      "signo": "Géminis",
+      "elemento": "Aire",
+      "lectura_astrologica": "Agilidad mental, comunicación, cambio de perspectiva y tránsito fluido entre ideas y etapas."
+    }
+  },
+  {
+    "id": "14-la-temperancia",
+    "numero": 14,
+    "nombre": "La Temperancia",
+    "arquetipo": "Armonía, moderación, alquimia interior, sanación y punto medio",
+    "interpretacion": {
+      "frase_clave": "No seas como paja delante del viento, ni como viento delante de paja.",
+      "derecha": "Equilibrio, moderación, cooperación, armonía emocional, buena salud, fluidez y avance sin extremos.",
+      "invertida": "Desequilibrio, excesos o extremos, dificultad para soltar viejos hábitos, falta de armonía o necesidad de escuchar la voz interior.",
+      "planos": {
+        "superior_espiritual": "Jeroglífico aa ('isla'), agua ondulada, estrella de siete rayos/Sirio y letra Nun.",
+        "medio_mental": "Ángel solar trasvasando dos líquidos entre ánforas verdes, con collar de catorce piedras y conexión con Sirio.",
+        "inferior_material": "Aguas serenas, tres lotos rosados y cobra que asciende: armonización emocional y elevación gradual."
+      },
+      "numerologia": "El 14 (1 + 4 = 5) representa equilibrio, adaptación, movimiento, intuición y armonización de opuestos.",
+      "meditacion": "Buscar el justo medio, calmar los extremos y armonizar mente, emoción y acción."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Nun",
+        "significado_literal": "Semilla o pez",
+        "sentido_en_carta": "Germinación, movimiento en las aguas, regeneración y confianza."
+      },
+      "simbolos_egipcios": [
+        "Ánforas / trasvase de líquidos: mezcla y equilibrio de fuerzas opuestas.",
+        "Flor de loto: pureza, apertura y renacimiento.",
+        "Agua ondulada: fluir emocional y purificación."
+      ],
+      "colores_clave": [
+        "Verde: salud, armonía, vitalidad y sanación.",
+        "Azul: serenidad, espiritualidad y fluir.",
+        "Blanco: pureza y claridad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Júpiter en Cáncer",
+      "planeta": "Júpiter",
+      "signo": "Cáncer",
+      "elemento": "Agua",
+      "lectura_astrologica": "Calidez, intuición, cuidado, armonía afectiva y confianza serena en los procesos."
+    }
+  },{
+    "id": "15-la-pasion",
+    "numero": 15,
+    "nombre": "La Pasión",
+    "arquetipo": "Fuerza instintiva, sombra, tentación, magnetismo y transmutación",
+    "interpretacion": {
+      "frase_clave": "Hiciéronme guarda de viñas y mi viña, que era mía, no guardé.",
+      "derecha": "Magnetismo, intensidad creativa o emocional, fuerza instintiva poderosa y pruebas que piden lucidez y autocontrol.",
+      "invertida": "Apego, tentaciones o deseos que nublan el juicio, descontrol, dependencias o tensiones marcadas.",
+      "planos": {
+        "superior_espiritual": "Corona atef, signácula de Bartzabel, cuerda anudada, jeroglífico sema-tauy y letra Sámej.",
+        "medio_mental": "Figura de Seth con cabeza de macho cabrío, cetro tcham, serpiente, mandil y adornos de responsabilidad y precisión.",
+        "inferior_material": "Jeroglífico ta (doble llama/candil) sobre las aguas: contraste entre depuración y rumbo consciente."
+      },
+      "numerologia": "El 15 (1 + 5 = 6) simboliza magnetismo, prueba, creatividad intensa y elección entre esclavitud instintiva o canalización consciente.",
+      "meditacion": "Reconocer deseos, miedos y sombras sin negarlas para transformarlas en fuerza creativa."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Sámej (Samekh)",
+        "significado_literal": "Espina o apoyo/sostén",
+        "sentido_en_carta": "Libertad de elegir sendero, encrucijada, lazos a revisar y cierre de etapa."
+      },
+      "simbolos_egipcios": [
+        "Sema-tauy: unión de las dos tierras, integración de luz y sombra.",
+        "Serpiente: fuerza vital, instinto y potencia transformadora.",
+        "Cetro Tcham: uso del saber y de la energía."
+      ],
+      "colores_clave": [
+        "Negro: misterio, sombra, profundidad y prueba.",
+        "Azul: lucidez mental y rumbo.",
+        "Blanco: envoltura física y claridad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Neptuno en Leo",
+      "planeta": "Neptuno",
+      "signo": "Leo",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Imaginación intensa, magnetismo y expresividad, con el desafío de evitar fantasías, orgullo o desborde."
+    }
+  },
+  {
+    "id": "16-la-fragilidad",
+    "numero": 16,
+    "nombre": "La Fragilidad",
+    "arquetipo": "Ruptura de estructuras rígidas, revelación repentina, cambio brusco y depuración",
+    "interpretacion": {
+      "frase_clave": "Luz de amanecer, luz de atardecer, lo importante es que sea luz.",
+      "derecha": "Crisis o giro repentino, ruptura de esquemas rígidos o ilusorios, cambio brusco y llamado a revisar lo que sostenía la situación.",
+      "invertida": "Fuerte sacudida o pérdida (proyecto, vínculo, estabilidad o recursos), estrés elevado o resistencia a soltar lo que cae.",
+      "planos": {
+        "superior_espiritual": "Espíritu de Mercurio Taphthartharath, cinco granos de arena y letra Ain en el plano superior.",
+        "medio_mental": "Obelisco fulminado por un rayo que abre estructuras rígidas para dar paso a una comprensión más real.",
+        "inferior_material": "Dos serpientes Uadjet en alerta y símbolos de poder (flagelo xu, cetro heka, báculo uas) sobre las aguas."
+      },
+      "numerologia": "El 16 (1 + 6 = 7) señala sacudida necesaria, caída de falsas seguridades y apertura a una conciencia más lúcida.",
+      "meditacion": "Aceptar lo que se desarma como oportunidad para ver con claridad y reconstruir sobre bases reales."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Ain (Ayin)",
+        "significado_literal": "Ojo o fuente",
+        "sentido_en_carta": "Visión interna, revelación, lucidez frente a engaños y paso de lo oculto a lo visible."
+      },
+      "simbolos_egipcios": [
+        "Obelisco: estabilidad, permanencia y estructura puesta a prueba.",
+        "Uadjet / serpientes: protección, fuerza vital y renovación.",
+        "Cetro Heka y báculo Uas: autoridad y poder manifestado."
+      ],
+      "colores_clave": [
+        "Rojo: impacto, energía abrupta y transformación.",
+        "Azul: claridad mental y profundidad.",
+        "Amarillo / Dorado: luz y revelación."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Mercurio en Virgo",
+      "planeta": "Mercurio",
+      "signo": "Virgo",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Exigencia de análisis, discernimiento y orden práctico tras un quiebre o revisión crítica."
+    }
+  },
+  {
+    "id": "17-la-esperanza",
+    "numero": 17,
+    "nombre": "La Esperanza",
+    "arquetipo": "Claridad, inspiración, renovación, fe serena y apertura",
+    "interpretacion": {
+      "frase_clave": "Unos hombres piden señales para creer y otros piden sabiduría para obrar, mas el corazón esperanzado lo tiene todo en su esperanza.",
+      "derecha": "Confianza, renovación, inspiración, armonía, apertura de caminos, proyectos o vínculos favorables y serenidad.",
+      "invertida": "Desánimo o desesperanza, desorden o frialdad vincular, mal cierre de un asunto o gastos sin medida.",
+      "planos": {
+        "superior_espiritual": "Estrella Sirio/Sopdet, puerta, inteligencia de Saturno Agiel y letra Pei en el plano superior.",
+        "medio_mental": "Isis/Sopdet con loto blanco y pluma azul vertiendo agua de dos ánforas sobre el río.",
+        "inferior_material": "Dos triángulos unidos por la base y triángulo que emerge de las aguas: enlace entre planos y revelación gradual."
+      },
+      "numerologia": "El 17 (1 + 7 = 8) simboliza armonía, visión interior, confianza y búsqueda de un sentido mayor.",
+      "meditacion": "Sostener una actitud abierta y serena para nutrir la esperanza y actuar con claridad."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Pei (Pe)",
+        "significado_literal": "Boca",
+        "sentido_en_carta": "Palabra, expresión creadora, comunicación y apertura a la comprensión."
+      },
+      "simbolos_egipcios": [
+        "Sirio / Sopdet: guía estelar, renovación y aguas vivificadoras.",
+        "Loto blanco (sesen): pureza, apertura y elevación.",
+        "Ánforas con agua: entrega, nutrición y fluir vital."
+      ],
+      "colores_clave": [
+        "Blanco: pureza, revelación y esperanza.",
+        "Azul: espiritualidad, verdad y serenidad.",
+        "Amarillo / Dorado: luz, claridad y vitalidad."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Saturno en Libra",
+      "planeta": "Saturno",
+      "signo": "Libra",
+      "elemento": "Aire",
+      "lectura_astrologica": "Equilibrio, tacto, cooperación, criterio justo y madurez en la relación con los demás."
+    }
+  },
+  {
+    "id": "18-el-crepusculo",
+    "numero": 18,
+    "nombre": "El Crepúsculo",
+    "arquetipo": "Inconsciente, penumbra, intuición, pruebas sutiles y lo no dicho",
+    "interpretacion": {
+      "frase_clave": "Sea tu caridad granero inagotable y tu paciencia no menos inagotable que tu caridad.",
+      "derecha": "Exploración de lo inconsciente, intuición o videncia, asuntos ocultos o por aclarar, inestabilidad o ecos del pasado.",
+      "invertida": "Engaños, confusión, falta de transparencia, rumores, duplicidad o miedos que conviene aclarar con cautela.",
+      "planos": {
+        "superior_espiritual": "Letra Tzádéli, sigilo de Saturno, luna menguante amarilla, caracol lunar y plano nocturno.",
+        "medio_mental": "Pirámide azul y su sombra junto a dos chacales: ascenso gradual e integración de aspectos oscuros o no reconocidos.",
+        "inferior_material": "Triángulo invertido con la diosa escorpión Selket sobre las aguas: receptividad, defensa y transformación emocional."
+      },
+      "numerologia": "El 18 (1 + 8 = 9) asocia dualidad de luz y sombra, ciclos nocturnos, intuición y cierre de etapa.",
+      "meditacion": "Caminar con calma en la penumbra sin dejarse llevar por el miedo ni la fantasía."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Tzádeh (Tsade / Tzadi)",
+        "significado_literal": "Anzuelo, arpón o espinazo de pez",
+        "sentido_en_carta": "Sondeo de las profundidades, enlace entre lo consciente y lo oculto, y discernimiento."
+      },
+      "simbolos_egipcios": [
+        "Chacales: orientación en la noche, vigilancia y tránsito.",
+        "Selket (escorpión): protección y cautela frente a lo venenoso o desbordado.",
+        "Pirámide: elevación y síntesis de los cuatro elementos."
+      ],
+      "colores_clave": [
+        "Azul: mente, introspección y profundidad.",
+        "Amarillo / Dorado: sabiduría y claridad en la noche.",
+        "Negro: oscuridad, misterio y lo inconsciente."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Urano en Escorpio",
+      "planeta": "Urano",
+      "signo": "Escorpio",
+      "elemento": "Agua",
+      "lectura_astrologica": "Profundidad emocional, intuición sobre temas ocultos y necesidad de transformar resentimientos o tensiones."
+    }
+  },
+  {
+    "id": "19-la-inspiracion",
+    "numero": 19,
+    "nombre": "La Inspiración",
+    "arquetipo": "Claridad solar, unión de opuestos, vitalidad, éxito y realización",
+    "interpretacion": {
+      "frase_clave": "Toma el escudo de tu fe y avanza con paso decidido, ya sea a favor del viento o contra todos los vientos.",
+      "derecha": "Claridad, vitalidad, éxito o avance favorable, armonía en vínculos, creatividad y respuesta positiva.",
+      "invertida": "Confusión momentánea, falta de claridad, orgullo o autosuficiencia, demoras o necesidad de soltar preconceptos.",
+      "planos": {
+        "superior_espiritual": "Piedra/símbolo de unidad, representación del espíritu planetario y letra Kuf en el plano superior.",
+        "medio_mental": "Pareja tomada de la mano bajo el sol radiante con siete rayos: unión de opuestos, claridad y vitalidad.",
+        "inferior_material": "Tres lotos sobre las aguas: apertura de conciencia, armonía y florecimiento."
+      },
+      "numerologia": "El 19 (1 + 9 = 10 -> 1) simboliza luz, claridad, realización, vitalidad y nuevo impulso.",
+      "meditacion": "Abrir el corazón y la mente a la claridad para actuar con sencillez, alegría y verdad."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Kuf (Qof / Cuf)",
+        "significado_literal": "Nuca, ojo de aguja o mono/sabiduría",
+        "sentido_en_carta": "Misterio, búsqueda profunda, creatividad y renovación interior."
+      },
+      "simbolos_egipcios": [
+        "Disco solar con rayos: claridad, fuerza vital y conciencia.",
+        "Flor de loto: apertura, armonía y despertar.",
+        "Piedra: cohesión, firmeza y unidad."
+      ],
+      "colores_clave": [
+        "Amarillo / Dorado: sol, alegría, inteligencia y realización.",
+        "Azul: claridad, espiritualidad y verdad.",
+        "Verde: vitalidad y crecimiento."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Plutón en Sagitario",
+      "planeta": "Plutón",
+      "signo": "Sagitario",
+      "elemento": "Fuego",
+      "lectura_astrologica": "Transformación de valores y mirada filosófica que impulsa a crecer con amplitud y autenticidad."
+    }
+  },
+  {
+    "id": "20-la-resurreccion",
+    "numero": 20,
+    "nombre": "La Resurrección",
+    "arquetipo": "Despertar, renovación tras una crisis, cierre de etapa y llamado interior",
+    "interpretacion": {
+      "frase_clave": "Flor de manzano, fruto en la viña, sembrado en madurez.",
+      "derecha": "Renovación luego de una crisis, llamado o decisión importante, cambio de mirada sobre uno mismo, avance y resolución.",
+      "invertida": "Impulsividad, falta de constancia, miedo a actuar, priorizar lo material sobre lo humano o resistirse a madurar.",
+      "planos": {
+        "superior_espiritual": "Jeroglífico re ('boca'/'abrir'), inteligencia solar Nakhiel y letra Reish en el plano superior.",
+        "medio_mental": "Sarcófago/momia y ave ba elevándose con cetro tcham y paleta: tránsito entre lo que cierra y lo que despierta.",
+        "inferior_material": "Columna papiriforme con loto abierto sobre las aguas: sostén, elevación y continuidad."
+      },
+      "numerologia": "El 20 (2 + 0 = 2) representa despertar, revelación de lo nuevo, cierre de etapa y decisión consciente.",
+      "meditacion": "Soltar viejas percepciones para asumir un cambio necesario con madurez y serenidad."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Reish (Resh)",
+        "significado_literal": "Cabeza",
+        "sentido_en_carta": "Inicio, conciencia, lucidez y renovación de la mente y el rumbo."
+      },
+      "simbolos_egipcios": [
+        "Ave Ba: movilidad entre planos, alma y despertar.",
+        "Jeroglífico Re (boca): expresión, juicio claro y apertura.",
+        "Columna con loto: firmeza y renacimiento."
+      ],
+      "colores_clave": [
+        "Azul: mente, profundidad y transformación.",
+        "Amarillo / Dorado: claridad, luz y vitalidad.",
+        "Verde: renovación y esperanza."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Marte en Capricornio",
+      "planeta": "Marte",
+      "signo": "Capricornio",
+      "elemento": "Tierra",
+      "lectura_astrologica": "Acción disciplinada, constancia, planificación y madurez para concretar cambios duraderos."
+    }
+  },
+  {
+    "id": "21-la-transmutacion",
+    "numero": 21,
+    "nombre": "La Transmutación",
+    "arquetipo": "Integración, armonía de opuestos, expansión de horizontes y plenitud",
+    "interpretacion": {
+      "frase_clave": "Sale el Sol y se pone; y otra vez vuelve a su lugar, donde torna a nacer.",
+      "derecha": "Plenitud, integración de aprendizajes, expansión de horizontes, viajes o nuevos caminos, perdón y armonía.",
+      "invertida": "Dificultad para cambiar por dentro, desengaños por elegir mal, aislamiento, confusión o crisis de sentido.",
+      "planos": {
+        "superior_espiritual": "Espíritu olímpico Aratron, flores de loto y letra Shin en el plano superior.",
+        "medio_mental": "Maat tocando el arpa junto a cuatro efigies de los signos fijos (toro, león, faraón, águila) y Atum-Ra.",
+        "inferior_material": "Cuatro campanas formando cruz con centro rosa sobre las aguas: armonización de los cuatro elementos."
+      },
+      "numerologia": "El 21 (2 + 1 = 3) simboliza integración, síntesis, culminación de un recorrido y apertura a un nuevo nivel.",
+      "meditacion": "Armonizar pensamiento, emoción y acción para cerrar el ciclo con serenidad y apertura."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Shin",
+        "significado_literal": "Diente o fuego",
+        "sentido_en_carta": "Fuego transformador, expansión, energía vital y síntesis de lo manifestado."
+      },
+      "simbolos_egipcios": [
+        "Cuatro efigies fijas (toro, león, faraón, águila): integración de los cuatro elementos.",
+        "Arpa: armonía, ritmo y serenidad.",
+        "Flores de loto: pureza y plenitud."
+      ],
+      "colores_clave": [
+        "Amarillo / Dorado: sabiduría, luz y realización.",
+        "Azul: armonía, verdad y profundidad.",
+        "Rojo / Rosa: vitalidad y amor."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Urano en Acuario",
+      "planeta": "Urano",
+      "signo": "Acuario",
+      "elemento": "Aire",
+      "lectura_astrologica": "Libertad interior, visión renovada, hermandad y apertura a nuevas formas de vincularse y crear."
+    }
+  },
+  {
+    "id": "22-el-regreso",
+    "numero": 22,
+    "nombre": "El Regreso",
+    "arquetipo": "Culminación, confianza, nuevo comienzo, libertad y síntesis",
+    "interpretacion": {
+      "frase_clave": "En su secreto no entre mi alma, ni en su puerto mi navío.",
+      "derecha": "Nuevo comienzo, proyecto o aventura prometedora, libertad y alegría vincular, avance fluido y apertura.",
+      "invertida": "Inmadurez, falta de rumbo o camino equivocado, superficialidad, promesas incumplidas o temor a asumir responsabilidades.",
+      "planos": {
+        "superior_espiritual": "Eclipse/astro superior, signácula de Venus, incensario derep y letra Tav en el plano superior.",
+        "medio_mental": "Figura con piel de pantera sosteniendo cetro uas y cruz ankh sobre Sobek/cocodrilo entre planos.",
+        "inferior_material": "Cruz/rueda en las aguas: síntesis de los cuatro elementos y cierre de etapa."
+      },
+      "numerologia": "El 22 (2 + 2 = 4) es número maestro de culminación, estructura, cierre y paso a una nueva etapa.",
+      "meditacion": "Avanzar con confianza, simpleza y responsabilidad sin temor a lo nuevo."
+    },
+    "simbologia": {
+      "letra_hebrea": {
+        "letra": "Tav (Tau)",
+        "significado_literal": "Cruz o marca/sello",
+        "sentido_en_carta": "Culminación, sello de un ciclo, síntesis de los cuatro elementos y paso a lo siguiente."
+      },
+      "simbolos_egipcios": [
+        "Cruz Ansada (Ankh): vida, continuidad y plenitud.",
+        "Cetro Uas: poder encauzado y dirección.",
+        "Cocodrilo / Sobek: profundidad de las aguas y prueba de coherencia."
+      ],
+      "colores_clave": [
+        "Azul: profundidad, verdad y serenidad.",
+        "Verde: fertilidad, apertura y renovación.",
+        "Rojo / Rosa: vitalidad, amor y entrega."
+      ]
+    },
+    "astrologia": {
+      "correspondencia": "Venus en Piscis",
+      "planeta": "Venus",
+      "signo": "Piscis",
+      "elemento": "Agua",
+      "lectura_astrologica": "Sensibilidad, empatía, compasión y apertura afectiva que corona el ciclo con suavidad y entrega."
+    }
+  }
+]

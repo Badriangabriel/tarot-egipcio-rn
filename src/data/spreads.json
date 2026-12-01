@@ -1,0 +1,49 @@
+[
+  {
+    "id": "una-carta",
+    "nombre": "Tirada de 1 carta",
+    "descripcion": "Respuesta puntual, clave del momento o energía principal de la consulta.",
+    "cantidadCartas": 1,
+    "posiciones": [
+      "Clave del momento"
+    ]
+  },
+  {
+    "id": "tres-cartas",
+    "nombre": "Tirada de 3 cartas",
+    "descripcion": "Pasado, presente y futuro o síntesis de la situación.",
+    "cantidadCartas": 3,
+    "posiciones": [
+      "Pasado",
+      "Presente",
+      "Futuro"
+    ]
+  },
+  {
+    "id": "cinco-cartas",
+    "nombre": "Tirada de 5 cartas",
+    "descripcion": "Panorama completo: origen, situación actual, desafío o bloqueo, camino y desenlace.",
+    "cantidadCartas": 5,
+    "posiciones": [
+      "Raíz / Origen",
+      "Presente",
+      "Desafío o bloqueo",
+      "Camino / Acción",
+      "Desenlace"
+    ]
+  },
+  {
+    "id": "relaciones-seis-cartas",
+    "nombre": "Tirada de relaciones (3 + 3)",
+    "descripcion": "Tres cartas para el consultante y tres para la otra persona o vínculo (pasado, presente y futuro).",
+    "cantidadCartas": 6,
+    "posiciones": [
+      "Consultante: Pasado",
+      "Consultante: Presente",
+      "Consultante: Futuro",
+      "Vínculo / Otra parte: Pasado",
+      "Vínculo / Otra parte: Presente",
+      "Vínculo / Otra parte: Futuro"
+    ]
+  }
+]
