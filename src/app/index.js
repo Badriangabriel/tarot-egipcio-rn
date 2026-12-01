@@ -1,3 +1,4 @@
+import React from "react";
 import { SafeAreaView, StatusBar } from "react-native";
 import TarotSpreadScreen from "../screens/TarotSpreadScreen";
 
