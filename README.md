@@ -1,41 +1,97 @@
-# Tarot Egipcio (React Native + Expo)
+# Tarot Egipcio (`tarot-egipcio-rn`)
 
-Aplicación de lectura de **Tarot Egipcio** desarrollada con React Native y Expo. Esta versión está lista para usar según las condiciones actuales del proyecto: incluye tiradas de Arcanos Mayores y Arcanos Menores (con vinculación a los Arcanos Egipcios 23–78 de *Almas de Luna*), rotación visual de `180°` para cartas invertidas, glifos hebreos y astrológicos en las secciones de Simbología y Astrología, y una pestaña de Síntesis Global.
+Aplicación multiplataforma desarrollada con **React Native** y **Expo Router** para realizar tiradas de **Tarot Egipcio**, consultar lecturas al derecho e invertidas, explorar simbología y astrología, y obtener una síntesis integrada entre Arcanos Mayores y Menores.
 
-## Estado de la entrega
+> **Demo web y vista previa:**
+> - **GIF de demostración (10s):** *(agregar aquí el GIF mostrando una tirada y una carta invertida)*
+> - **Demo web publicada:** *(agregar aquí el enlace de GitHub Pages o Netlify generado con `npx expo export -p web`)*
 
-* **Listo en esta entrega:** tiradas de Arcanos Mayores y Arcanos Menores (1, 3 y 4 cartas), vínculo con Arcanos Egipcios (23–78), volteo y rotación de cartas invertidas (`180°`), glifos hebreos y astrológicos en Simbología y Astrología, y pestaña de Síntesis Global.
-* **Próxima etapa:** compilación y prueba del APK offline para uso independiente sin depender del servidor de desarrollo.
+---
 
-## Qué necesitás antes de empezar
+## Cómo usar la aplicación
 
-* **Node.js** (versión LTS recomendada) instalado en tu computadora.
-* **Git** para clonar el repositorio.
-* **Para probar en celular:** la app **Expo Go** en tu teléfono Android o iOS (conectado a la misma red Wi-Fi que tu computadora). También podés probar la versión web desde el navegador.
+1. **Elegí una pestaña principal:**
+   - **Arcanos Mayores:** tiradas con los 22 Arcanos Mayores.
+   - **Arcanos Menores:** tiradas con los 56 naipes menores vinculados a los Arcanos 23–78 (*Almas de Luna*).
+   - **Síntesis Global:** integra las cartas reveladas de Mayores y Menores siguiendo el método de **Laura Tuan** (elemento predominante, orientación general, fuerza arquetípica, concreción cotidiana y consejo final).
+2. **Seleccioná el tipo de tirada y opciones:**
+   - Elegí una tirada disponible (1 carta, 3 cartas, 4 pilares elementales o las configuradas en `src/data/spreads.json`).
+   - Activá o desactivá **"Permitir cartas invertidas"**.
+3. **Repartí y revelá:**
+   - Tocá **"Barajar y repartir"** para generar una tirada sin repetir cartas.
+   - Tocá cada carta para voltearla individualmente o presioná **"Revelar todas"**.
+   - En **Arcanos Mayores**, las cartas reveladas muestran además su **Simbología** (letra hebrea, símbolos egipcios y colores clave) y **Astrología**.
 
-## Cómo instalar y abrir el proyecto
+---
 
-Abrí una terminal y ejecutá estos comandos en orden:
+## Arquitectura del proyecto
 
-1. **Clonar el repositorio:**
-   ```bash
-   git clone https://github.com/Badriangabriel/tarot-egipcio-rn.git
-.
+```text
+tarot-egipcio-rn/
+├── src/
+│   ├── app/
+│   │   └── index.js                 # Punto de entrada con Expo Router
+│   ├── assets/
+│   │   └── cardImages.js            # Mapeo de ilustraciones de cartas
+│   ├── components/
+│   │   ├── TarotCard.js             # Tarjeta y dinámica de volteo
+│   │   ├── SpreadSelector.js        # Selector de tirada, invertidas y acciones
+│   │   ├── TarotBoard.js            # Mesa y disposición de cartas repartidas
+│   │   └── ReadingTabs.js           # Lecturas, simbología/astrología y síntesis
+│   ├── data/
+│   │   ├── cards.json               # Datos de Arcanos Mayores
+│   │   ├── minorArcana.json         # Base de Arcanos Menores
+│   │   └── spreads.json             # Definición de tiradas
+│   ├── screens/
+│   │   └── TarotSpreadScreen.js     # Estado principal y navegación por pestañas
+│   └── utils/
+│       ├── tarotEngine.js           # Mazo, barajado, tiradas y síntesis
+│       └── tarotSymbols.js          # Glifos hebreos y astrológicos
+├── scripts/
+│   └── copiar_mazo.py               # Utilidad en Python para organizar/copiar imágenes del mazo
+├── tests/
+│   └── tarotEngine.test.js          # Pruebas unitarias con Jest
+├── app.json
+└── package.json
 ```
 
-2. Entrar a la carpeta del proyecto:
+---
+
+## Equipo y roles
+
+- **Arquitectura, React Native / Expo Router, UI y calidad:** estructura del proyecto, modularización en componentes (`SpreadSelector`, `TarotBoard`, `ReadingTabs`), configuración de Expo/salida web, pruebas unitarias con Jest y documentación.
+- **Lógica de los 78 Arcanos, datos/Python y dinámica de cartas:** modelado de datos, preparación de recursos con Python (`scripts/copiar_mazo.py`), reglas de Arcanos Mayores y Menores, significados al derecho/invertidos y comportamiento de tiradas/volteo.
+
+---
+
+## Ejecución, build web y pruebas
+
+### Levantar en desarrollo
 ```bash
-
-cd tarot-egipcio-rn
-```
-
-3. Instalar las dependencias:
-```bash
-
 npm install
-```
-4. Iniciar la aplicación con Expo:
-```bash
-
 npx expo start
 ```
+Abrí en navegador (`w`) o escaneá el QR con **Expo Go**.
+
+### Exportar versión web estática
+```bash
+npx expo export -p web
+```
+
+### Correr pruebas unitarias
+```bash
+npm test
+```
+
+### Script en Python (`scripts/copiar_mazo.py`)
+Toma las rutas de imágenes definidas en `src/data/cards.json` y copia los archivos `.png` correspondientes desde `assets/cards/` hacia la ruta esperada dentro del repositorio:
+```bash
+python scripts/copiar_mazo.py
+```
+
+---
+
+## Limitaciones y uso de IA
+
+- **Limitaciones actuales:** los datos se cargan en local/offline desde JSON sin backend remoto; la correspondencia con *Almas de Luna* y la generación/distribución final de APK offline dependen del set de datos y del empaquetado correspondiente.
+- **Uso de IA:** se empleó asistencia de inteligencia artificial para apoyar la refactorización de componentes, la depuración de rutas/configuración, la redacción de pruebas con Jest y la documentación, validando los cambios en el código y en los tests (ver `AGENTS.md` si está disponible en el repo).
