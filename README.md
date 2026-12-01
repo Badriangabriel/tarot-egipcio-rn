@@ -1,56 +1,37 @@
-# Welcome to your Expo app 👋
+# Tarot Egipcio (React Native + Expo)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicación de lectura de **Tarot Egipcio** desarrollada con React Native y Expo. Esta versión está lista para usar según las condiciones actuales del proyecto: incluye tiradas de Arcanos Mayores y Arcanos Menores (con vinculación a los Arcanos Egipcios 23–78 de *Almas de Luna*), rotación visual de `180°` para cartas invertidas, glifos hebreos y astrológicos en las secciones de Simbología y Astrología, y una pestaña de Síntesis Global.
 
-## Get started
+## Estado de la entrega
 
-1. Install dependencies
+* **Listo en esta entrega:** tiradas de Arcanos Mayores y Arcanos Menores (1, 3 y 4 cartas), vínculo con Arcanos Egipcios (23–78), volteo y rotación de cartas invertidas (`180°`), glifos hebreos y astrológicos en Simbología y Astrología, y pestaña de Síntesis Global.
+* **Próxima etapa:** compilación y prueba del APK offline para uso independiente sin depender del servidor de desarrollo.
 
+## Qué necesitás antes de empezar
+
+* **Node.js** (versión LTS recomendada) instalado en tu computadora.
+* **Git** para clonar el repositorio.
+* **Para probar en celular:** la app **Expo Go** en tu teléfono Android o iOS (conectado a la misma red Wi-Fi que tu computadora). También podés probar la versión web desde el navegador.
+
+## Cómo instalar y abrir el proyecto
+
+Abrí una terminal y ejecutá estos comandos en orden:
+
+1. **Clonar el repositorio:**
    ```bash
-   npm install
-   ```
+   git clone [https://github.com/Badriangabriel/tarot-egipcio-rn.git](https://github.com/Badriangabriel/tarot-egipcio-rn.git)
 
-2. Start the app
+2. Entrar a la carpeta del proyecto:
+Bash
 
-   ```bash
-   npx expo start
-   ```
+cd tarot-egipcio-rn
 
-In the output, you'll find options to open the app in a
+3.Instalar las dependencias:
+Bash
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+npm install
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+4.Iniciar la aplicación con Expo:
+Bash
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+npx expo start
