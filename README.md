@@ -8,7 +8,7 @@ Aplicación multiplataforma desarrollada con **React Native** y **Expo Router** 
 
 > **Demo web y vista previa:**
 > - **Vista previa / captura:** incluida arriba en `assets/prueba-app-tarot.jpg`.
-> - **Demo web publicada:** *(agregar aquí el enlace de GitHub Pages o Netlify generado con `npx expo export -p web`)*
+> - **Demo web publicada:** [https://tarot-egipcio.vercel.app](https://tarot-egipcio.vercel.app)
 
 ---
 
