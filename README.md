@@ -1,5 +1,7 @@
 # Tarot Egipcio (`tarot-egipcio-rn`)
 
+![Demo Tarot Egipcio](assets/prueba-app-tarot.gif)
+
 ![Vista previa de Tarot Egipcio](assets/prueba-app-tarot.jpg)
 
 Aplicación multiplataforma desarrollada con **React Native** y **Expo Router** para realizar tiradas de **Tarot Egipcio**, consultar lecturas al derecho e invertidas, explorar simbología y astrología, y obtener una síntesis integrada entre Arcanos Mayores y Menores.
