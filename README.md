@@ -19,19 +19,23 @@ Abrí una terminal y ejecutá estos comandos en orden:
 
 1. **Clonar el repositorio:**
    ```bash
-   git clone [https://github.com/Badriangabriel/tarot-egipcio-rn.git](https://github.com/Badriangabriel/tarot-egipcio-rn.git)
+   git clone https://github.com/Badriangabriel/tarot-egipcio-rn.git
+.
+```
 
 2. Entrar a la carpeta del proyecto:
-Bash
+```bash
 
 cd tarot-egipcio-rn
+```
 
-3.Instalar las dependencias:
-Bash
+3. Instalar las dependencias:
+```bash
 
 npm install
-
-4.Iniciar la aplicación con Expo:
-Bash
+```
+4. Iniciar la aplicación con Expo:
+```bash
 
 npx expo start
+```
