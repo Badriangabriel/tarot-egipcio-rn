@@ -94,8 +94,6 @@ python scripts/copiar_mazo.py
 ```
 
 ---
-
-## Limitaciones y uso de IA
-
-- **Limitaciones actuales:** los datos se cargan en local/offline desde JSON sin backend remoto; la correspondencia con *Almas de Luna* y la generación/distribución final de APK offline dependen del set de datos y del empaquetado correspondiente.
-- **Uso de IA:** se empleó asistencia de inteligencia artificial para apoyar la refactorización de componentes, la depuración de rutas/configuración, la redacción de pruebas con Jest y la documentación, validando los cambios en el código y en los tests (ver `AGENTS.md` si está disponible en el repo).
+- **Demo web publicada:** [https://tarot-egipcio.vercel.app/](https://tarot-egipcio.vercel.app/)
+- **Limitaciones actuales:** los datos del mazo se cargan localmente desde JSON sin backend remoto; la correspondencia con *Almas de Luna* y la generación/distribución final de APK offline dependen del set de datos y del empaquetado correspondiente.
+- **Uso de IA:** se empleó asistencia de inteligencia artificial para apoyar la refactorización de componentes, la depuración de rutas/configuración, la redacción de pruebas con Jest y la documentación, validando todos los cambios en el código y en los tests.
